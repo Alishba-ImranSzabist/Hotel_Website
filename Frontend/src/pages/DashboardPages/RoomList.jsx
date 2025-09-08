@@ -25,7 +25,7 @@ export default function RoomList() {
     fetchRooms();
   }, []);
 
-  // --- Styles (same as UserList.jsx) ---
+  
   const containerStyle = {
     backgroundColor: "#F5E8DC",
     padding: "40px",
@@ -106,7 +106,7 @@ export default function RoomList() {
               <td style={cellStyle}>{room.roomType}</td>
               <td style={cellStyle}>${room.pricePerNight}</td>
               <td style={cellStyle}>
-                {room.availability ? "Available ✅" : "Not Available ❌"}
+                {room.availability ? "Available " : "Not Available "}
               </td>
               <td style={cellStyle}>{room.status}</td>
               <td style={cellStyle}>

@@ -7,8 +7,8 @@ export default function AboutUs() {
         padding: "40px",
         display: "flex",
         flexDirection: "column",
-        alignItems: "center", // centers everything horizontally
-        textAlign: "center", // makes text balanced
+        alignItems: "center", 
+        textAlign: "center", 
       }}
     >
       <h2

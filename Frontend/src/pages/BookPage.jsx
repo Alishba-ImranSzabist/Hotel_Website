@@ -39,10 +39,10 @@ export default function BookPage() {
           state: { room, formData }, // 
         });
       } else {
-        setMessage("❌ Booking failed: " + response.data.message);
+        setMessage(" Booking failed: " + response.data.message);
       }
     } catch (err) {
-      setMessage("❌ Booking failed due to error.");
+      setMessage(" Booking failed due to error.");
       console.log(err);
     }
   };

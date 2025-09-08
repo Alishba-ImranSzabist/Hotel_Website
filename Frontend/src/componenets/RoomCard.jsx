@@ -9,7 +9,7 @@ export default function RoomCard() {
   useEffect(() => {
     const fetchRooms = async () => {
       try {
-        const res = await axios.get("http://localhost:3000/api/rooms/roomlist"); // <-- your actual API route
+        const res = await axios.get("http://localhost:3000/api/rooms/roomlist"); 
         console.log("Rooms fetched:", res.data);
         if (res.data.status) {
           setRooms(res.data.rooms);

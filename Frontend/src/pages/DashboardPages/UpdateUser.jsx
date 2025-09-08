@@ -7,7 +7,7 @@ import { useEffect } from "react";
 export default function UpdateUser() {
   const navigate = useNavigate();
 
-   const { id } = useParams(); //  get ID from URL
+   const { id } = useParams(); 
    const [formData, setFormData] = useState({
      email: "",
      name: "",
@@ -17,7 +17,7 @@ export default function UpdateUser() {
    });
 
    useEffect(() => {
-     // fetch user data to pre-fill form
+   
      const fetchUser = async () => {
        try {
          const res = await axios.get(`http://localhost:3000/api/user/${id}`);

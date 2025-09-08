@@ -1,4 +1,4 @@
-// pages/DashboardPages/DeleteRoom.jsx
+
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -67,7 +67,7 @@ export default function DeleteRoom() {
             </p>
             <p>
               <strong>Availability:</strong>{" "}
-              {room.availability ? "Available ✅" : "Not Available ❌"}
+              {room.availability ? "Available " : "Not Available "}
             </p>
           </div>
 
@@ -88,7 +88,7 @@ export default function DeleteRoom() {
   );
 }
 
-// ---------------- STYLES ----------------
+// ---------------- STYLES ----------------==-------------------------------------------------------------------
 const containerStyle = {
   display: "flex",
   justifyContent: "center",

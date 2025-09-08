@@ -30,7 +30,7 @@ export default function CreateRoom() {
       data.append("description", formData.description);
 
       if (file) {
-        data.append("file", file); // fieldname must match multer's "upload.single('photoURl')"
+        data.append("file", file); 
       }
       let res = await axios.post(
         "http://localhost:3000/api/rooms/create",
@@ -77,7 +77,7 @@ export default function CreateRoom() {
           Create Room
         </h2>
 
-        {/* Room Number */}
+     
         <div style={formGroupStyle}>
           <label htmlFor="roomNumber">Room Number</label>
           <input
@@ -102,7 +102,6 @@ export default function CreateRoom() {
           />
         </div>
 
-        {/* Room Type */}
         <div style={formGroupStyle}>
           <label htmlFor="roomType">Room Type</label>
           <select
@@ -118,7 +117,7 @@ export default function CreateRoom() {
           </select>
         </div>
 
-        {/* Price Per Night */}
+      
         <div style={formGroupStyle}>
           <label htmlFor="pricePerNight">Price per Night</label>
           <input
@@ -131,7 +130,7 @@ export default function CreateRoom() {
           />
         </div>
 
-        {/* Availability */}
+   
         <div style={formGroupStyle}>
           <label htmlFor="isAvailable">Availability</label>
           <select
@@ -157,7 +156,7 @@ export default function CreateRoom() {
           />
         </div>
 
-        {/* Status */}
+      
         <div style={formGroupStyle}>
           <label htmlFor="status">Status</label>
           <select
@@ -173,7 +172,7 @@ export default function CreateRoom() {
           </select>
         </div>
 
-        {/* Submit Button */}
+      
         <button
           type="submit"
           style={{

@@ -80,7 +80,7 @@ export default function DeleteUser() {
   );
 }
 
-// ---------------- STYLES ----------------
+// ---------------- STYLES --------------------------------------------------------------------------
 const containerStyle = {
   display: "flex",
   justifyContent: "center",

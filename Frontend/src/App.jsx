@@ -62,7 +62,7 @@ export default function App() {
             <Route path="updateuser/:id" element={<UpdateUser />} />
             <Route path="updateroom/:id" element={<UpdateRoom />} />
 
-            <Route path="bookinglist" element={<BookingList />} />
+            <Route path="allbookings" element={<BookingList />} />
           </Route>
           <Route path="/Signup" element={<Signup />} />
           <Route path="/Signin" element={<Signin />} />

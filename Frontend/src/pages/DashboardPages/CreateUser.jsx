@@ -76,7 +76,6 @@ export default function CreateUser() {
           Create User
         </h2>
 
-        {/* Name */}
         <div style={formGroupStyle}>
           <label htmlFor="name">Full Name</label>
           <input
@@ -89,7 +88,7 @@ export default function CreateUser() {
           />
         </div>
 
-        {/* Email */}
+     
         <div style={formGroupStyle}>
           <label htmlFor="email">Email Address</label>
           <input
@@ -102,7 +101,7 @@ export default function CreateUser() {
           />
         </div>
 
-        {/* Phone */}
+ 
         <div style={formGroupStyle}>
           <label htmlFor="phone">Phone Number</label>
           <input
@@ -115,7 +114,7 @@ export default function CreateUser() {
           />
         </div>
 
-        {/* Role */}
+      
         <div style={formGroupStyle}>
           <label htmlFor="role">Role</label>
           <select
@@ -131,7 +130,7 @@ export default function CreateUser() {
           </select>
         </div>
 
-        {/* Password */}
+   
         <div style={formGroupStyle}>
           <label htmlFor="password">Password</label>
           <input

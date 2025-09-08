@@ -103,7 +103,7 @@ const containerStyle = {
   minHeight: "100vh",
   fontFamily: "Arial, sans-serif",
   padding: "20px",
-  overflowY: "auto", // allow vertical scroll
+  overflowY: "auto", 
 };
 
 

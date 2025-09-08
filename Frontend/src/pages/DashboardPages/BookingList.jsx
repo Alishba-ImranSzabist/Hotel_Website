@@ -12,7 +12,7 @@ export default function BookingList() {
       try {
         const res = await axios.get(
           "http://localhost:3000/api/booking/allbookings"
-        ); // <-- your actual API route
+        ); 
         console.log("Bookings fetched:", res.data.bookings);
         if (res.data.status) {
           setBookings(res.data.bookings);
@@ -27,9 +27,9 @@ export default function BookingList() {
     fetchBookings();
   }, []);
 
-  // 🎨 Styles
+ 
   const containerStyle = {
-    backgroundColor: "#F5E8DC", // light mint green
+    backgroundColor: "#F5E8DC",
     padding: "40px",
     minHeight: "100vh",
     fontFamily: "sans-serif",
@@ -58,7 +58,7 @@ export default function BookingList() {
   };
 
   const buttonStyle = {
-    backgroundColor: "#8B735B", // steel blue (Update)
+    backgroundColor: "#8B735B", 
     color: "#fff",
     border: "none",
     padding: "6px 12px",
@@ -69,7 +69,7 @@ export default function BookingList() {
 
   const deleteButtonStyle = {
     ...buttonStyle,
-    backgroundColor: "#B22222", // red (Delete)
+    backgroundColor: "#B22222", 
   };
 
   return (
@@ -91,7 +91,9 @@ export default function BookingList() {
           {bookings?.map((booking) => (
             <tr key={booking?._id} style={rowStyle}>
               <td style={cellStyle}>{booking?.customerName}</td>
-              <td style={cellStyle}>{booking?.roomId._id}</td>
+              <td style={cellStyle}>
+                {booking?.roomId ? booking.roomId._id : "No Room Assigned"}
+              </td>
               <td style={cellStyle}>
                 {new Date(booking?.checkInDate).toLocaleDateString()}
               </td>

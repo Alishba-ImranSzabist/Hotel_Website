@@ -10,10 +10,10 @@ import {
   Settings,
   ClipboardList,
 } from "lucide-react";
-import axios from "axios"; // Required for API call
+import axios from "axios"; 
 
 const Dashboard = () => {
-  const navigate = useNavigate(); // For redirect
+  const navigate = useNavigate(); 
 
   const handleLogout = async () => {
     try {
@@ -60,12 +60,16 @@ const Dashboard = () => {
           >
             <Users className="w-5 h-5 mr-2" /> Users List
           </Link>
-          <Link
+
+
+          {/* <Link
             to="profile"
             className="flex items-center text-[#8B735B] hover:text-amber-800"
           >
             <User className="w-5 h-5 mr-2" /> Profile
-          </Link>
+          </Link> */}
+
+
           <Link
             to="setting"
             className="flex items-center text-[#8B735B] hover:text-amber-800"
@@ -73,7 +77,7 @@ const Dashboard = () => {
             <Settings className="w-5 h-5 mr-2" /> Setting
           </Link>
           <Link
-            to="bookinglist"
+            to="allbookings"
             className="flex items-center text-[#8B735B] hover:text-amber-800"
           >
             <ClipboardList className="w-5 h-5 mr-2" /> Booking list
